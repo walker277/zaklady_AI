@@ -1,0 +1,7 @@
+Nejdříve program načte data ze souboru do grafu. Obstará metoda prectiSoubor(). Ve třídě graf se nejdříve vytvoří seznamSousednosti (HashMapa, kde klíčem je vrchol a hodnotou LinkedList obsahující Hrany (cena cesty a sousední vrchol) a heuristickaCena (HashMapa, kde klíčem je vrchol a hodnotou heuristická cena k vrcholu). Následně se spustí metoda Astar(). Funguje na principu prioritní fronty a 2 hashMap, kde v jedné si uchováváme cenu reálné cesty k vrcholu a v druhé cestu přes vrcholy k dotyčnému vrcholu. Následně z prioritní fronty odebíráme vždy prvek. Otestujeme, zda to není vrchol G. Pokud ne, pro každý sousední vrchol spočítáme cestu od počátku až do souseda a to porovnáme s cenou cesty uložené v již předtím zmíněné HashMapě. Pokud je menší, aktualizujeme hashMapy, vytvoříme vrchol, vrcholu spočítáme hodnotu ohodnocené funkce (reálná cesta plus heuristická cena) a vrchol vložíme do prioritní fronty. Výsledkem programu jsou dva výpisy. První určuje cestu z počátečního do koncového bodu zjištěnou Astar s heuristickou cenou ze souboru. Druhý vypíše cestu zjištěnou Astar s heuristickou cenou 0. Můžeme si všimnout, že cesty jsou stejné. Při průchodu s heuristickou cenou 0 však bylo z fronty vybráno více vrcholů. U souboru cv4_vstup.txt je to například vrchol A.
+
+Celý popis implementace je možné nalézt ve třídách projektu či kontraktech metod.
+
+Proces spuštění:
+Uživatel si rozbalí zip. V místě, kde se nachází soubor Run.sh, si zobrazí terminál a soubor spustí příkazem bash Run.sh. Následně by měl vidět výpis.
+
